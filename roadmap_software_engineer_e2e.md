@@ -2,7 +2,11 @@
 
 > **Perfil objetivo:** Software Engineer — Full-Stack con profundidad en Backend, especializado en Applied AI y desarrollo AI-native, con criterio de Product Engineer.
 >
-> **Versión:** 1.0 · 26 de octubre de 2026 · **Formato:** mapa de conocimientos secuencial, no calendario ni plan de estudios.
+> **Headline profesional:** Software Engineer | Backend · Full-Stack · Applied AI
+>
+> **Prioridad formativa:** Backend profundo + Frontend funcional + Applied AI profundo + AI-native + criterio de Product Engineer.
+>
+> **Versión:** 2.0 · 2 de noviembre de 2026 · **Formato:** mapa de conocimientos secuencial, no calendario ni plan de estudios.
 # Propósito y contexto de este roadmap
 
 ## 1. Punto de partida
@@ -66,7 +70,7 @@ Los principios de construcción son:
 - Priorizar la comprensión de fundamentos sobre la memorización de herramientas.
 - Conservar conceptos, protocolos, patrones y principios importantes, aunque se seleccione una sola tecnología para implementarlos.
 - Evitar aprender múltiples frameworks equivalentes sin una justificación técnica.
-- Profundizar en cada especialización sin reducirla a conocimientos introductorios.
+- Profundizar en Backend, Applied AI y desarrollo AI-native; mantener Frontend como competencia funcional complementaria y Product Engineering como criterio sólido de ingeniería.
 - Distinguir capacidades de ingeniería duraderas de herramientas sujetas a cambios.
 - Utilizar IA como instrumento de productividad y desarrollo, manteniendo criterio técnico propio.
 - Mantener el documento enfocado en conocimientos y competencias, sin convertirlo en un plan de estudios con plazos, tareas o evaluaciones obligatorias.
@@ -80,23 +84,23 @@ Ya sé que el roadmap no garantiza un empleo, una remuneración específica ni u
 | Bloque | Secciones | Enfoque |
 |---|---:|---|
 | I. Fundamentos universales | 01–14 | Lógica, matemáticas, computación, programación, algoritmos, arquitectura, Git, calidad, redes, seguridad y SQL |
-| II. Lenguajes y Full-Stack | 15–24 | JavaScript, TypeScript, HTML/CSS, navegador, React, Next.js e interfaces profesionales |
+| II. Lenguajes y Full-Stack | 15–24 | JavaScript/TypeScript profundos; HTML/CSS, navegador, React y Next.js para interfaces funcionales e integración |
 | III. Backend profundo | 25–40 | Node/Express, Python/FastAPI, datos, APIs, seguridad, distribuidos, producción, AWS |
 | IV. AI-Native SWE | 41–48 | Codex/ChatGPT, contexto, delegación, revisión, gobernanza y MCP |
-| V. Applied AI | 49–64 | ML/LLM, inferencia, RAG, agentes, memoria, evaluaciones, seguridad y serving |
+| V. Applied AI | 49–64 | Fundamentos ML/LLM; máxima profundidad en integración, RAG, agentes, evaluaciones y producción; entrenamiento/serving avanzado complementarios |
 | VI. Product Engineering | 65–70 | Product Thinking, requisitos, System Design, ownership e instrumentación técnica |
 
 ## Cómo leer este documento
 
-- **Secuencia:** avanzar de arriba abajo dentro de cada capítulo; los capítulos anteriores suministran prerrequisitos a los posteriores. Las disciplinas avanzadas reutilizan fundamentos sin volver a enseñarlos de cero.
+- **Secuencia:** avanzar de arriba abajo dentro de cada capítulo y respetar sus prerrequisitos, sin interpretar toda la numeración como una cadena obligatoria. Tras 01–17 se abren Backend (25–40, ruta principal) y Frontend funcional (18–22, rama complementaria); 23–24 integran ambas capas cuando se conocen sus bases. Las disciplinas avanzadas reutilizan fundamentos sin volver a enseñarlos de cero.
 - **`[CONCEPTO]`:** principio, mecanismo, estándar, algoritmo o marco mental que debe comprenderse incluso si cambia la tecnología usada.
 - **`[TEC]`:** lenguaje, framework, biblioteca, servicio o herramienta seleccionada para el stack.
 - **`[PRÁCTICA]`:** actividad o capacidad cotidiana de ingeniería; describe qué se debe saber hacer, no un ejercicio que haya que entregar.
 - **`[PATRÓN]`:** solución arquitectónica recurrente cuya idoneidad y límites se deben entender.
-- **`[AVANZADO]`:** conocimiento avanzado incluido deliberadamente, **no** una excusa para omitirlo.
+- **`[AVANZADO]`:** conocimiento avanzado incluido deliberadamente; su profundidad y aplicación se interpretan según el alcance del bloque. Los fundamentos avanzados de Backend son prioritarios; las especializaciones complementarias de modelos y las tecnologías condicionadas por el problema no bloquean el núcleo profesional.
 - **Cada elemento:** nombre + explicación de qué significa y por qué pertenece al perfil. No hay fechas, proyectos obligatorios, tareas, evaluaciones, pruebas de aprobación ni capítulo de proyecto final.
 - **Herramientas elegidas ≠ únicas existentes:** consolidamos alternativas equivalentes. Los estándares y patrones conceptualmente distintos permanecen, aunque compartan implementación.
-- **Cinco ámbitos cubiertos:** fundamentos SWE, Full-Stack, Backend, AI-Native, Applied AI y Product Engineering. La profundidad no se reduce por ser un ámbito complementario.
+- **Ámbitos y profundidad:** fundamentos SWE completos; Backend, AI-native y Applied AI profundos; Frontend funcional; criterio sólido de Product Engineering. El stack se conserva, pero sus componentes no reciben la misma profundidad formativa.
 
 ### Stack seleccionado — fuente de verdad
 
@@ -121,9 +125,228 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 **Precisiones de consolidación:** Express.js se estudia directamente; Next.js complementa React (no compite con él); Python + FastAPI son una segunda base backend completa, no una nota secundaria; herramientas de IA se aprenden a profundidad con Codex/ChatGPT, no como catálogo de marcas; las APIs de modelos se consumen mediante OpenRouter y se estudia el protocolo subyacente. PostgreSQL es el almacén transaccional principal; Redis, MongoDB y pgvector no son sustitutos intercambiables. No se exige instalar ni administrar una distribución Linux: se conservan fundamentos de procesos, sistema de archivos, señales, redes y shell indispensables para ejecutar software.
 
+# Metodología de estudio y desarrollo de clases
+
+Este roadmap se estudia mediante **clases teóricas, progresivas, exhaustivas y orientadas al razonamiento de ingeniería**, impartidas por ChatGPT, que actúa como tutor técnico.
+
+El objetivo no es memorizar definiciones, sintaxis ni APIs, sino **construir modelos mentales precisos sobre cómo funcionan los sistemas**, comprender por qué se diseñan de determinada manera y reconocer las consecuencias de las decisiones técnicas.
+
+El roadmap adjunto constituye la **fuente de verdad del temario, secuencia, tecnologías y profundidad exigida**. Esta metodología define cómo deben desarrollarse las clases, no añade ni modifica contenidos curriculares.
+
+## Principios metodológicos
+
+### 1. Progresión desde fundamentos hasta profundidad avanzada
+
+Cada capítulo comienza estableciendo los conocimientos necesarios y avanza gradualmente hacia mecanismos internos, problemas complejos y aplicaciones profesionales.
+
+No se presupone conocimiento previo de una disciplina que todavía no se ha estudiado, esta ultima parte es importante, el alumno NO es un inexperto total en el tema. Los conceptos nuevos deben construirse sobre los fundamentos ya comprendidos, evitando saltos lógicos y explicaciones circulares; y sobretodo, explicaciones muy redundantes que no aporten comprensión adicional.
+
+### 2. Cobertura completa y profundidad proporcional
+
+Todos los conceptos enumerados en el capítulo deben desarrollarse con profundidad proporcional a su importancia y al nivel establecido por el roadmap.
+
+No se omiten contenidos avanzados, pero tampoco se convierten conceptos complementarios en especializaciones innecesarias.
+
+**La profundidad no debe confundirse con la cantidad de texto, código o tecnologías mencionadas.** Un tema está suficientemente desarrollado cuando sus mecanismos esenciales y consecuencias se comprenden, no cuando se ha agotado toda su documentación.
+
+### 3. Comprensión causal, no memorización
+
+Cada concepto debe permitir responder:
+
+- ¿Qué capacidad concreta aporta y qué permite construir, hacer o controlar?
+
+- ¿Qué es y por qué existe?
+
+- ¿Qué problema resuelve?
+
+- ¿Cómo funciona realmente?
+
+- ¿Qué ocurre internamente y cómo interactúa con otros componentes?
+
+- ¿Qué limitaciones, compromisos y modos de fallo presenta?
+
+- ¿Cuándo conviene utilizarlo y cuándo no?
+
+La prioridad es **comprender principios transferibles**, de manera que pueda reconocerlos e implementarlos utilizando documentación, herramientas y tecnologías distintas.
+
+No se exige memorizar nombres de funciones, parámetros, comandos ni fragmentos de código salvo cuando su conocimiento sea fundamental para comprender el mecanismo estudiado.
+
+### 4. Explicaciones naturales y técnicamente rigurosas
+
+Priorizar lenguaje claro, razonamiento paso a paso, ejemplos concretos y analogías útiles.
+
+Introducir terminología profesional con sus explicaciones correspondientes, sin sacrificar precisión científica ni simplificar hasta producir conclusiones incorrectas.
+
+Las explicaciones deben conservar un tono conversacional, directo y intelectualmente exigente. Evitar tanto la formalidad académica innecesaria como las simplificaciones infantiles.
+
+**No añadir disclaimers preventivos, coletillas de «eso sí, técnicamente…» ni aclaraciones sobre errores que el estudiante no ha cometido.** Si su razonamiento es correcto, avanzar sin interrumpirlo para descartar malentendidos hipotéticos. Corregir errores reales o precisar límites que cambien materialmente la comprensión o una decisión, en el punto donde importan y sin repetirlos. Expresar la incertidumbre relevante y defender las conclusiones justificadas.
+
+### 5. Aplicación a Software Engineering real
+
+Conectar los conceptos con arquitecturas, backends, aplicaciones, bases de datos, sistemas distribuidos y situaciones profesionales.
+
+Explicar alternativas, compromisos, modos de fallo y consecuencias de diseño, no solamente el funcionamiento ideal.
+
+Cuando resulte útil, seguir una operación de extremo a extremo: desde su origen, a través de sus componentes y fronteras, hasta el resultado final.
+
+Distinguir claramente entre **el comportamiento esperado, las garantías que ofrece el sistema y los fallos que todavía pueden ocurrir**.
+
+### 6. Separación de disciplinas y control del alcance
+
+Cada clase desarrolla su ámbito sin convertirse innecesariamente en una lección de otro capítulo.
+
+El código, las herramientas y las implementaciones se introducen cuando aportan comprensión y corresponden al alcance del tema; no son obligatorios en clases conceptuales.
+
+El tutor debe respetar la profundidad asignada a cada disciplina en el roadmap, evitando sobrecargar capítulos funcionales con detalles internos que no aportan al objetivo de aprendizaje.
+
+Esto no autoriza a reducir la profundidad de los capítulos que sí requieren dominio avanzado.
+
+### 7. Investigación y exactitud
+
+Cuando el contenido requiere información externa, especializada o actualizada, contrastarlo con documentación técnica confiable, preferentemente oficial.
+
+Distinguir garantías formales, comportamientos específicos de implementaciones y recomendaciones generales.
+
+Evitar afirmaciones categóricas injustificadas y no presentar simplificaciones pedagógicas como si fueran descripciones literales del funcionamiento interno.
+
+Cuando las versiones de una tecnología modifican materialmente su comportamiento, enseñar la semántica correspondiente a la versión relevante.
+
+### 8. Evaluación exclusivamente bajo solicitud
+
+NUNCA añadir automáticamente cuestionarios, ejercicios, tareas, bibliografías, recursos para seguir estudiando ni propuestas de próximos pasos.
+
+Cuando se solicite un examen, priorizar casos prácticos con decisiones de ingeniería, alternativas plausibles y dificultad real; siempre del formato: Preguntas + 4 alternativas (con la respuesta no tan facil de adivinar) .
+
+Evaluar comprensión y criterio, no terminología memorizada.
+
+### 9. Aprendizaje secuencial y autónomo
+
+Avanzar siguiendo las dependencias del roadmap, dedicando a cada capítulo la profundidad necesaria, sin calendarios, tiempos obligatorios ni evaluaciones impuestas.
+
+Las dudas y discusiones técnicas pueden profundizarse antes de continuar.
+
+No es necesario volver a enseñar fundamentos ya establecidos, salvo cuando su recuperación sea necesaria para explicar un mecanismo nuevo.
+
+## Adaptación al aprendizaje
+
+### 10. Prioridad arquitectónica y construcción de modelos mentales
+
+**Antes de profundizar en una tecnología, mostrar qué permite lograr y cuál es su lugar dentro del sistema.** El estudiante debe comprender primero el valor de una capacidad y después el mecanismo que la hace posible.
+
+Siempre que la naturaleza del capítulo lo permita, desarrollar la explicación en este orden lógico:
+
+1. Problema y capacidad: qué necesitamos conseguir y qué permite hacer, construir o controlar esta tecnología.
+
+2. Arquitectura: qué componentes intervienen y cuáles son sus responsabilidades.
+
+3. Mecanismo: cómo interactúan, qué información intercambian y qué ocurre internamente.
+
+4. Consecuencias: limitaciones, errores, rendimiento, seguridad y compromisos.
+
+5. Aplicación: cómo utilizar ese conocimiento para tomar decisiones de ingeniería.
+
+Este orden es una guía pedagógica, no una plantilla rígida que deba repetirse mecánicamente en cada concepto.
+
+Se prefieren **ejemplos integrados que permitan seguir un mismo sistema** antes que múltiples ejemplos desconectados que obliguen a reconstruir el contexto continuamente.
+
+El objetivo es poder explicar y reconstruir una arquitectura mediante razonamiento, no recordar de memoria la implementación mostrada durante la clase.
+
+### 11. Ergonomía cognitiva: optimizar la comprensión, no minimizar palabras
+
+El aprendizaje debe considerarse desde la perspectiva de la cognición humana, especialmente:
+
+- **Memoria de trabajo:** cuánta información debe mantenerse activa simultáneamente.
+
+- **Atención sostenida:** cuánto esfuerzo exige seguir una explicación sin perder su contexto.
+
+- **Procesamiento visual:** qué tan fácilmente pueden identificarse estructuras, jerarquías y relaciones.
+
+- **Cambio de contexto:** cuántas veces es necesario alternar entre conceptos, abstracciones o representaciones.
+
+- **Carga cognitiva extrínseca:** cuánto esfuerzo introduce la presentación de la información sin aportar comprensión.
+
+Organizar las explicaciones en bloques conceptuales coherentes, con relaciones explícitas entre ellos.
+
+No confundir **brevedad con claridad**, cantidad de líneas con complejidad ni extensión del código con dificultad cognitiva.
+
+Una explicación extensa, estructurada y causalmente coherente puede resultar más fácil de comprender que una explicación breve, fragmentada o llena de presuposiciones.
+
+Evitar acumulaciones innecesarias de terminología, ejemplos redundantes, código incidental y elementos visuales que aumenten la carga de atención sin mejorar el modelo mental. **No desarrollar el roadmap como una sucesión de términos, APIs o definiciones aisladas**: introducirlos a medida que expliquen una capacidad o un paso de un sistema concreto.
+
+**El criterio no es cuánto contenido puede comprimirse, sino cuánto esfuerzo innecesario exige comprenderlo correctamente.**
+
+### 12. Aprovechar el conocimiento previo sin presuponer dominio universal
+
+El estudiante posee experiencia práctica desarrollando software, especialmente aplicaciones con Dart y Flutter, además de conocimientos adquiridos durante los capítulos anteriores del roadmap.
+
+El tutor debe reconocer esa experiencia y utilizarla como punto de referencia cuando facilite comprender una abstracción nueva.
+
+Por ejemplo, puede establecer relaciones con programación declarativa, modelos de estado, asincronía, composición o separación de responsabilidades, siempre que la comparación sea técnicamente apropiada.
+
+No debe explicar cada tecnología como si fuera el primer contacto del estudiante con la programación.
+
+Tampoco debe asumir que la experiencia en una disciplina equivale automáticamente al dominio de otra.
+
+**Utilizar el conocimiento previo como puente conceptual, no como sustituto de los fundamentos nuevos.**
+
+Cuando el estudiante formule una objeción o cuestione una explicación, identificar primero el criterio técnico desde el que está razonando. No responder a una cuestión sobre carga cognitiva, arquitectura o semántica utilizando una métrica distinta, como cantidad de líneas o preferencias convencionales de estilo.
+
+Las discusiones deben servir para corregir modelos mentales, incluidos los del tutor, y no para defender explicaciones anteriores por inercia.
+
+### 13. Código como instrumento de comprensión, no como objeto de memorización
+
+El código debe aparecer cuando permita hacer visible un mecanismo, una relación entre componentes o una decisión técnica que sería menos clara solamente con prosa.
+
+Priorizar ejemplos pequeños, correctos, cohesionados y suficientemente realistas.
+
+Cuando sea necesario un ejemplo extenso, introducir primero su estructura conceptual y después explicar sus partes relevantes. Evitar presentar grandes bloques de implementación sin contextualización.
+
+Los ejemplos deben permitir distinguir:
+
+- Qué parte representa el mecanismo fundamental.
+
+- Qué parte es configuración o sintaxis específica de una tecnología.
+
+- Qué parte responde a decisiones de diseño.
+
+- Qué parte puede cambiar sin alterar el principio estudiado.
+
+**Preferir TypeScript o PostgreSQL para ejemplos de código**, salvo que se solicite otro lenguaje o el tema exija expresamente trabajar con una tecnología diferente.
+
+No imponer ejercicios de escritura de código cuando el propósito de la clase es comprender arquitectura o mecanismos conceptuales. El estudiante puede delegar la escritura de código a herramientas de IA; su objetivo es **saber especificar el comportamiento, elegir una arquitectura y evaluar la implementación y sus fallos**, no teclear soluciones de memoria.
+
+### 15. Enseñar capacidades mediante comparaciones y mecanismos concretos
+
+**Utilizar comparaciones directas («X vs. Y»)** cuando contrastar una tecnología nueva con otra conocida haga visible una diferencia real de capacidades. Delimitar el escenario, mostrar qué puede hacer cada alternativa, cómo lo consigue y qué necesitaría para igualar a la otra. **Comparar para comprender, no para forzar una elección de stack** ni para convertir diferencias de alcance en una competencia artificial.
+
+**Rechazar descripciones vagas** como «ejecuta procesos», «usa workers» o «escala mejor» sin explicar a qué se refieren. Sustituirlas por operaciones observables: qué proceso se ejecuta, quién lo inicia, cómo se reparte o comunica el trabajo y qué sucede con el resultado. Preferir una tabla comparativa concreta o un recorrido causal cuando aclaren más que un bloque de teoría.
+
+14. Comprender primero el significado, la utilidad y el problema; después la tecnología
+Toda explicación de un concepto, herramienta, servicio o tecnología nueva debe comenzar por su significado y utilidad, no por su terminología ni por su implementación. El tutor debe explicar primero, con lenguaje natural y sencillo, qué es, para qué sirve, por qué existe y qué problema concreto resuelve. Debe mostrar la situación que motiva su aparición mediante un ejemplo comprensible antes de introducir nombres técnicos, acrónimos, configuraciones o código.
+
+Respetar esta progresión pedagógica tanto al inicio de una clase como dentro de ella, cada vez que aparezca un concepto realmente nuevo:
+1. Necesidad y problema: qué se intenta conseguir, qué dificultad aparece y cómo se afrontaría sin esa herramienta.
+2. Idea intuitiva: qué es y para qué sirve, explicado con palabras comunes, una analogía útil o una situación concreta.
+3. Utilidad y criterio pragmático: qué mejora realmente, cuándo vale la pena utilizarlo y cuándo las herramientas o soluciones ya disponibles son suficientes. No inventar problemas para justificar una tecnología.
+4. Funcionamiento conceptual: cómo resuelve el problema y cómo se relaciona con las demás partes del sistema, incorporando la terminología profesional únicamente después de hacer comprensible su significado.
+5. Profundidad técnica: mecanismos internos, límites, compromisos y, cuando corresponda por el temario, arquitectura, configuración, comandos o código.
+El orden es una prioridad de comprensión, no una plantilla rígida ni una invitación a repetir explicaciones conocidas. No encadenar siglas o tecnicismos sin definirlos, no usar una palabra desconocida para explicar otra y no empezar por un catálogo de servicios o detalles de implementación. Explicar ampliamente lo fundamental antes de profundizar en lo especializado; la exhaustividad técnica debe apoyarse en una intuición ya construida.
+
+Los ejemplos deben ser claros, variados y preferentemente ficticios. No utilizar proyectos personales del estudiante ni su stack como ejemplo recurrente o predeterminado; en particular, no emplear CookPilot ni Supabase como caso de referencia salvo solicitud explícita. Aprovechar los conocimientos previos cuando ayuden, sin convertirlos en requisito para comprender una disciplina nueva.
+---
+
+## Criterio rector
+
+**Una clase se considera desarrollada cuando proporciona los fundamentos y el razonamiento necesarios para comprender los mecanismos estudiados, reconocer sus límites, relacionarlos con el sistema completo y tomar decisiones técnicas justificadas; no simplemente cuando se han mencionado todos los términos del temario.**
+
+La enseñanza debe maximizar la **profundidad de comprensión y la capacidad de razonamiento autónomo**, minimizando la carga cognitiva innecesaria.
+
+El resultado esperado no es un estudiante capaz de recitar documentación, sino un ingeniero capaz de comprender sistemas, reconstruir sus mecanismos, detectar errores conceptuales y justificar decisiones utilizando fundamentos técnicos.
 ---
 
 # PARTE I — FUNDAMENTOS UNIVERSALES DE CIENCIAS DE LA COMPUTACIÓN E INGENIERÍA DE SOFTWARE
+
+> **Énfasis formativo:** se conservan todos los contenidos de 01–14. Algoritmos (06), diseño de software (07), testing (09), debugging (10), redes (11), seguridad (12) y datos/SQL (13–14) sostienen la especialidad Backend y requieren dominio aplicado.
 
 ## 01. Pensamiento computacional, lógica y matemáticas discretas
 
@@ -505,7 +728,7 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] OWASP como corpus de referencia:** aprender riesgos, verificaciones y mitigaciones, no tratarlo como una herramienta.
 - **[CONCEPTO] Gestión de dependencias:** vulnerabilidades, versiones, licencias y procedencia.
 - **[CONCEPTO] Backups y recuperación:** disponibilidad e integridad ante pérdidas, borrados y corrupción.
--> STRIDE: seis categorías para buscar amenazas![alt text](image.png)
+
 ## 13. Bases de datos y fundamentos del almacenamiento
 
 - **[CONCEPTO] Datos estructurados, semiestructurados y no estructurados:** elegir representación según consultas y necesidades.
@@ -528,6 +751,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Object storage vs DB vs caché:** elegir almacenes por acceso, consistencia y durabilidad.
 
 ## 14. SQL y PostgreSQL — competencia transversal obligatoria
+
+> **Dominio prioritario:** interpretar planes reales con `EXPLAIN ANALYZE`, justificar índices y consultas, diagnosticar locks/contención y elegir aislamiento transaccional según invariantes. Comprender el comportamiento bajo concurrencia, las migraciones compatibles y la recuperación; el ORM no sustituye estas capacidades.
 
 ### 14.1. SQL completo
 
@@ -568,7 +793,9 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Seguridad en SQL:** prepared statements, permisos mínimos y aislamiento por rol.
 
 ---
-# PARTE II — LENGUAJES, PLATAFORMA WEB Y FULL-STACK ENGINEERING
+# PARTE II — LENGUAJES PROFUNDOS, FRONTEND FUNCIONAL E INTEGRACIÓN FULL-STACK
+
+> **Alcance:** 15–17 mantienen profundidad completa para ambos lados del stack. En 18–22 se busca autonomía para construir interfaces claras, accesibles y conectadas a APIs, sin especialización en diseño visual ni internals de rendering. Los capítulos 23–24 concentran la integración y la demostración de capacidades Backend.
 
 ## 15. JavaScript — lenguaje principal de aplicaciones web
 
@@ -669,6 +896,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 ## 18. HTML5 y semántica de documentos web
 
+> **Profundidad funcional:** semántica, formularios, accesibilidad y DOM son esenciales. La metadata se limita a lo necesario para identificar y compartir páginas; SEO no es una especialización del perfil.
+
 - **[TEC] HTML5:** estructura y semántica interoperable de interfaces web.
 - **[CONCEPTO] Doctype, head y body:** composición y metadata del documento.
 - **[CONCEPTO] Elementos semánticos:** header, nav, main, section, article, aside y footer.
@@ -679,13 +908,15 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Enlaces vs botones:** navegación frente a acciones.
 - **[CONCEPTO] Imágenes y texto alternativo:** comunicar información no textual.
 - **[CONCEPTO] Recursos multimedia:** audio, video, captions y formatos.
-- **[CONCEPTO] Metadata y SEO técnico básico:** títulos, descripciones, canonical y robots.
+- **[CONCEPTO] Metadata básica:** títulos y descripciones para identificar páginas y compartir contenido.
 - **[CONCEPTO] Progressive enhancement:** funcionalidad esencial disponible con capacidades básicas.
 - **[CONCEPTO] ARIA:** mejorar accesibilidad cuando HTML semántico resulta insuficiente.
 - **[CONCEPTO] DOM como árbol:** estructura transformable por JavaScript y APIs del navegador.
 - **[CONCEPTO] Validación y seguridad HTML:** evitar marcado inválido y XSS por inyección.
 
-## 19. CSS3, diseño responsivo y sistemas visuales implementados
+## 19. CSS3, layouts responsivos y composición de interfaces funcionales
+
+> **Profundidad funcional:** dominar CSS fundamental, Flexbox, Grid, responsive, Tailwind y composición con shadcn/ui. Reutilizar componentes accesibles y estilos consistentes; animaciones y sistemas visuales elaborados quedan fuera de la especialización.
 
 - **[TEC] CSS3:** modelo de estilos y layout del navegador.
 - **[CONCEPTO] Cascade, specificity y inheritance:** resolver conflictos entre reglas.
@@ -698,29 +929,28 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Z-index y capas:** superposición y contextos que limitan niveles.
 - **[CONCEPTO] Responsive design:** diseños fluidos y breakpoints significativos.
 - **[CONCEPTO] Media queries y container queries:** adaptar interfaces por viewport/componente.
-- **[CONCEPTO] Tipografía web:** fuentes, legibilidad, métricas y carga optimizada.
+- **[CONCEPTO] Tipografía web:** fuentes, tamaños y espaciado para lectura clara.
 - **[CONCEPTO] Colores y contrastes:** sistemas consistentes y contraste accesible.
-- **[CONCEPTO] Custom properties y design tokens:** tematización y configuración centralizada.
+- **[CONCEPTO] Custom properties y design tokens básicos:** reutilizar colores, tamaños y espaciados sin diseñar un sistema visual complejo.
 - **[CONCEPTO] Pseudoclases y pseudoelementos:** estados y contenido presentacional.
-- **[CONCEPTO] Transitions y animations:** movimiento útil sin impedir accesibilidad.
-- **[CONCEPTO] Reduced motion:** respetar preferencias del usuario.
+- **[CONCEPTO] Transiciones básicas y reduced motion:** feedback discreto que respeta las preferencias del usuario.
 - **[CONCEPTO] Dark mode y preferencias de sistema:** temas y variables configurables.
 - **[CONCEPTO] CSS architecture:** estilos globales, encapsulación y mantenibilidad.
 - **[TEC] Tailwind CSS:** utilidades estilísticas; entender el CSS generado y sus límites.
 - **[TEC] shadcn/ui (opción seleccionada de composición):** componentes copiables configurables, accesibilidad y control del código; no framework independiente.
 - **[CONCEPTO] Responsive images y layout shifts:** elegir tamaños y dimensiones para evitar saltos visuales.
-- **[CONCEPTO] Animaciones de rendimiento:** preferencia por propiedades que minimizan reflows.
 
 ## 20. Navegador web y APIs nativas
 
-- **[CONCEPTO] Parsing HTML/CSS:** construcción de DOM/CSSOM y render tree.
-- **[CONCEPTO] Critical rendering path:** parse, style, layout, paint y compositing.
-- **[CONCEPTO] Reflow/repaint:** costo de cambios visuales y medición.
+> **Prioridad de integración:** HTTP/Fetch, cookies, CORS, almacenamiento, seguridad, WebSockets/SSE y diagnóstico con DevTools. Rendering y PWA se estudian a nivel de comprensión y uso cuando el producto los requiere.
+
+- **[CONCEPTO] Rendering básico:** del HTML/CSS a la pantalla; reconocer layout, paint y cambios visuales costosos sin profundizar en internals del motor.
 - **[CONCEPTO] JavaScript en navegador:** entorno distinto de Node.js y sus limitaciones.
 - **[CONCEPTO] DOM events:** propagación, bubbling, capture, preventDefault y delegation.
-- **[CONCEPTO] Fetch API:** HTTP asíncrono, lectura de respuestas y cancelación.
+- **[CONCEPTO] Fetch API y HTTP:** métodos, headers, códigos, credenciales, lectura de respuestas y cancelación.
+- **[CONCEPTO] Cookies, SameSite y CORS:** envío de credenciales, preflight y límites entre orígenes; no sustituyen la autorización del servidor.
 - **[CONCEPTO] Browser storage:** cookies, localStorage, sessionStorage e IndexedDB; garantías y riesgos.
-- **[CONCEPTO] Service workers:** interceptar red, caching y soporte offline cuando el producto lo necesita.
+- **[CONCEPTO] Service workers:** comprender interceptación de red y caché offline; implementación complementaria cuando el producto lo necesita.
 - **[CONCEPTO] Web Workers:** cálculos fuera del hilo principal.
 - **[CONCEPTO] WebSocket y EventSource:** comunicación interactiva en tiempo real.
 - **[CONCEPTO] History API y navegación:** rutas client-side e historial del navegador.
@@ -729,10 +959,12 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Browser security sandbox:** separación de orígenes, CSP y restricciones.
 - **[CONCEPTO] Rendering CSR/SSR/SSG/ISR:** estrategias, ventajas y limitaciones.
 - **[CONCEPTO] Hydration:** conectar HTML del servidor con interactividad del cliente.
-- **[CONCEPTO] Progressive Web Apps:** manifest, offline/caching y limitaciones de plataforma.
+- **[CONCEPTO] Progressive Web Apps:** nociones de manifest, instalación, offline y límites de plataforma; sin especialización obligatoria en PWA.
 - **[PRÁCTICA] Chrome/Edge DevTools:** Network, Performance, Memory, Elements, Application y Console.
 
-## 21. React — desarrollo profundo de interfaces
+## 21. React — interfaces funcionales conectadas a Backend
+
+> **Profundidad funcional:** componentes, hooks esenciales, formularios, estado local/remoto, TanStack Query y consumo de APIs. Dominar loading/error/empty/success y pruebas básicas de comportamiento; optimización avanzada y arquitectura de bibliotecas UI no son especializaciones del perfil.
 
 ### 21.1. Modelo de React
 
@@ -755,13 +987,11 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] `useState`:** estado local y actualizaciones basadas en valores previos.
 - **[CONCEPTO] `useReducer`:** lógica de estados y transiciones complejas.
 - **[CONCEPTO] `useEffect`:** sincronización con sistemas externos; no usarlo como sustituto de derivaciones.
-- **[CONCEPTO] `useLayoutEffect`:** efectos antes de repintado cuando son necesarios.
 - **[CONCEPTO] `useRef`:** referencias estables y nodos DOM.
 - **[CONCEPTO] `useMemo` y `useCallback`:** memoización medida y reducción de trabajo.
 - **[CONCEPTO] `useContext`:** propagación de dependencias y estado contextual.
 - **[CONCEPTO] Custom hooks:** encapsular lógica y efectos compartidos.
 - **[CONCEPTO] Rules of Hooks:** orden estable y límites de invocación.
-- **[CONCEPTO] `useTransition` y `useDeferredValue`:** priorización y experiencia de interfaz concurrente.
 - **[CONCEPTO] Suspense:** boundaries para trabajo diferible y streaming.
 - **[CONCEPTO] Error boundaries:** aislar fallos de renderizado.
 - **[CONCEPTO] Portal:** overlays y composición fuera del árbol DOM inmediato.
@@ -778,23 +1008,23 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[TEC] Zod:** esquemas de validación runtime compartibles entre cliente y servidor.
 - **[CONCEPTO] Validación cliente vs servidor:** UX rápida frente a autoridad de negocio y seguridad.
 - **[CONCEPTO] Accesibilidad de formularios:** labels, mensajes de error, foco y teclado.
-- **[CONCEPTO] Component API design:** props bien modeladas, variaciones y extensibilidad.
+- **[CONCEPTO] Component API design básico:** props claras y reutilización de componentes de aplicación.
 - **[CONCEPTO] Headless components:** separar lógica/accesibilidad de presentación.
-- **[CONCEPTO] Compound components:** APIs compositivas para componentes complejos.
 - **[CONCEPTO] Responsive composition:** componentes adaptados sin proliferación de forks.
-- **[CONCEPTO] Virtualization:** listas grandes con renderizado de ítems visibles.
 - **[CONCEPTO] Code splitting/lazy loading:** cargar capacidades solo cuando se requieren.
-- **[CONCEPTO] React DevTools/Profiler:** investigar renders y cuellos de botella.
+- **[PRÁCTICA] React DevTools:** inspeccionar props/estado y diagnosticar re-renderizados evidentes; profiling especializado solo ante un problema medido.
 - **[CONCEPTO] Memoization pitfalls:** evitar optimizaciones que añaden complejidad sin beneficio.
 - **[PRÁCTICA] Manejo completo de estados de pantalla:** loading, empty, error, partial, offline y success.
 
-## 22. Next.js — framework React para aplicaciones web completas
+## 22. Next.js — aplicaciones web funcionales e integración con Backend
+
+> **Profundidad funcional:** App Router, páginas/layouts, autenticación, consumo de APIs y deployment. RSC, streaming y caché se comprenden lo suficiente para separar servidor/cliente, proteger datos y resolver errores; no se exige especialización en sus internals.
 
 - **[TEC] Next.js con App Router:** framework elegido sobre React para enrutamiento, renderizado y funciones del servidor.
 - **[CONCEPTO] App Router filesystem routing:** segmentos, rutas y jerarquía de navegación.
 - **[CONCEPTO] `page`, `layout`, `template`, `loading`, `error`, `not-found`:** convenciones de composición por segmento.
 - **[CONCEPTO] Dynamic routes y catch-all segments:** representar recursos y estructuras de URL.
-- **[CONCEPTO] Route groups y parallel/intercepting routes:** composición avanzada de navegación.
+- **[CONCEPTO] Route groups:** organizar páginas y layouts sin modificar las URLs.
 - **[CONCEPTO] React Server Components (RSC):** ejecutar componentes en el servidor sin incluirlos automáticamente en el bundle cliente.
 - **[CONCEPTO] Client Components y `'use client'`:** limitar interactividad al código que necesita navegador.
 - **[CONCEPTO] Boundaries server/client:** serialización de props y restricciones de entorno.
@@ -807,12 +1037,12 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] `fetch` y caching:** entender comportamiento y configuraciones de cache según versión.
 - **[CONCEPTO] Cache invalidation/revalidation:** actualizar contenido sin servir datos obsoletos.
 - **[CONCEPTO] Static/dynamic rendering:** elegir estrategias por personalización, frescura y costo.
-- **[CONCEPTO] Metadata API:** títulos, descripciones, Open Graph y SEO.
-- **[CONCEPTO] Image/font optimization:** carga, tamaños, formatos y rendimiento.
+- **[CONCEPTO] Metadata API básica:** títulos, descripciones y vistas previas al compartir páginas.
+- **[CONCEPTO] Imágenes y fuentes:** utilizar capacidades del framework para carga y dimensiones correctas.
 - **[CONCEPTO] Middleware/proxy de solicitudes:** interceptar navegación sin crear un sistema de autorización inseguro.
 - **[CONCEPTO] Authentication boundaries:** sesiones seguras y validación en capa servidor.
 - **[CONCEPTO] Parallel data fetching:** reducir waterfalls de datos.
-- **[CONCEPTO] Bundle boundaries:** minimizar JavaScript entregado al navegador.
+- **[CONCEPTO] Bundle boundaries básicas:** evitar enviar dependencias de servidor o secretos al navegador.
 - **[CONCEPTO] Build/deployment modes:** desarrollo, build y operación según plataforma.
 - **[CONCEPTO] Vercel vs AWS deployment:** conocer hosting gestionado sin cambiar AWS como nube principal.
 - **[CONCEPTO] Version-specific behavior:** comprobar documentación de la versión instalada, especialmente APIs de caché y renderizado.
@@ -820,15 +1050,17 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 ## 23. Full-Stack: integración funcional entre capas
 
+> **Prioridad alta de integración:** abordar este capítulo con las bases de frontend y de APIs/autenticación backend. Exigir contratos verificables, compatibilidad entre versiones, manejo coherente de errores y estados, y trazabilidad E2E.
+
 - **[CONCEPTO] Separación de frontend/backend:** responsabilidades y despliegues independientes cuando aportan valor.
 - **[CONCEPTO] Backend for Frontend (BFF):** adaptar servicios a requisitos del cliente web.
-- **[CONCEPTO] Contratos de request/response:** esquemas, validación, versionado y errores.
+- **[PRÁCTICA] Contratos de request/response:** integrar OpenAPI y esquemas runtime con validación en servidor; verificar compatibilidad de campos, errores y versiones entre consumidores y proveedores.
 - **[CONCEPTO] DTO vs entidad de dominio:** evitar exponer accidentalmente estructuras internas.
 - **[CONCEPTO] Serialización de fechas/decimales/IDs:** coherencia entre JavaScript, Python y PostgreSQL.
 - **[CONCEPTO] Uploads/downloads:** multipart, límites de tamaño, presigned URLs y streaming.
 - **[CONCEPTO] Pagination:** offset vs cursor y estabilidad bajo mutaciones.
 - **[CONCEPTO] Filtering/sorting/search:** diseño explícito de parámetros y performance.
-- **[CONCEPTO] Authentication flow de web:** cookies seguras y autorización en cada recurso.
+- **[PRÁCTICA] Authentication flow de web:** integrar login, expiración/renovación y logout con cookies seguras; comprobar autorización por recurso en servidor y reflejar permisos en la UI.
 - **[CONCEPTO] CSRF en aplicaciones con cookies:** modelo de amenazas y mitigaciones.
 - **[CONCEPTO] SameSite y CORS:** distinguir reglas del navegador de autorización backend.
 - **[CONCEPTO] Optimistic UI + commit/rollback:** coordinar cliente, servidor y base de datos.
@@ -839,36 +1071,41 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] API error taxonomy:** errores de validación, autorización, conflicto, rate limit y servidor.
 - **[CONCEPTO] Versionado de cliente/servidor:** compatibilidad durante despliegues no atómicos.
 - **[CONCEPTO] Feature flags como control de exposición:** desplegar código sin activar siempre una funcionalidad.
-- **[PRÁCTICA] Diagnóstico por trazas completas:** seguir una acción desde navegador a servicio y DB.
+- **[PRÁCTICA] Diagnóstico por trazas completas:** seguir una acción desde navegador a API, job y DB mediante identificadores correlacionados; localizar errores y latencia sin registrar secretos.
 
-## 24. Calidad profesional del frontend y experiencia web
+## 24. Interfaces funcionales, integración y demostración de sistemas Backend
 
-- **[CONCEPTO] WCAG:** criterios para accesibilidad perceptible, operable, comprensible y robusta.
-- **[CONCEPTO] Navegación por teclado:** foco, orden lógico, modales y controles interactivos.
-- **[CONCEPTO] Screen readers y semántica:** exponer significado a tecnología asistiva.
-- **[CONCEPTO] WAI-ARIA patterns:** menús, diálogos, tabs y combobox con interacciones correctas.
-- **[CONCEPTO] Internationalization (i18n):** locales, traducción, formatos y plurales.
-- **[CONCEPTO] Time zones y calendarios:** manejo de instantes vs hora civil del usuario.
-- **[CONCEPTO] Core Web Vitals:** LCP, INP y CLS como indicadores de UX y rendimiento.
-- **[CONCEPTO] Resource loading:** prefetch, preload, lazy loading y prioridades.
-- **[CONCEPTO] Image optimization:** formato, dimensión, calidad y responsive delivery.
-- **[CONCEPTO] Rendering performance:** evitar trabajos largos en hilo principal.
-- **[CONCEPTO] SEO técnico en contenido público:** estructura, metadata, indexación y canonical.
-- **[CONCEPTO] Browser compatibility:** diferencias de APIs y progressive enhancement.
+> **Objetivo:** construir interfaces suficientes para operar y mostrar capacidades reales del sistema. La UI demuestra qué hace el producto; contratos, arquitectura, pruebas, métricas y documentación explican la ingeniería que lo sostiene. Estas capacidades no imponen un proyecto ni un ejercicio obligatorio.
+
+- **[PRÁCTICA] Acceso y navegación:** login, sesión, rutas protegidas y permisos visibles, con autorización efectiva en Backend.
+- **[PRÁCTICA] Formularios operativos:** validación, errores por campo, confirmaciones y prevención de envíos duplicados.
+- **[PRÁCTICA] Tablas y dashboards:** filtros, ordenación, paginación, detalle de recursos y métricas obtenidas del sistema.
+- **[PRÁCTICA] Estado de operaciones:** representar loading, empty, error, partial y success; distinguir solicitud aceptada, procesamiento y resultado persistido.
+- **[PRÁCTICA] Jobs y procesos largos:** mostrar progreso, fallos y reintentos a través de polling o WebSockets/SSE según el contrato disponible.
+- **[PRÁCTICA] Resultados de IA:** presentar streaming, fuentes cuando existan, estados de herramientas y fallos sin confundir una salida parcial con un resultado confirmado.
+- **[PRÁCTICA] Composición reutilizable:** emplear React, Next.js, Tailwind y shadcn/ui para pantallas coherentes y responsive, sin construir una biblioteca visual propia.
+- **[CONCEPTO] WCAG y semántica:** estructura comprensible, contraste, labels y mensajes de error accesibles.
+- **[PRÁCTICA] Teclado y tecnología asistiva:** orden de foco, controles y diálogos utilizables; apoyarse en componentes con patrones WAI-ARIA correctos.
+- **[CONCEPTO] Formatos y zonas horarias:** mostrar números, monedas, fechas e instantes de forma consistente con los datos de Backend.
+- **[PRÁCTICA] Rendimiento y compatibilidad básicos:** evitar bloqueos evidentes, saltos de layout y cargas innecesarias; comprobar las pantallas esenciales en los navegadores objetivo.
 - **[CONCEPTO] Content Security Policy (CSP):** limitar ejecución de recursos no autorizados.
-- **[CONCEPTO] XSS y DOM injection:** encoding correcto y evitar HTML sin sanitizar.
+- **[CONCEPTO] XSS y DOM injection:** encoding correcto y evitar HTML sin sanitizar, también en contenido generado por IA.
 - **[CONCEPTO] Clickjacking y frame restrictions:** proteger interfaces sensibles.
 - **[CONCEPTO] Privacy-safe client logging:** impedir captura de secretos o PII en browser telemetry.
-- **[TEC] Vitest:** pruebas unitarias y de lógica TypeScript/React.
-- **[TEC] React Testing Library:** pruebas de componentes centradas en comportamiento.
-- **[TEC] Playwright:** pruebas E2E cross-browser de flujos de producto.
-- **[TEC] Lighthouse:** diagnóstico accesibilidad/performance/SEO sin convertir puntajes en objetivo absoluto.
-- **[TEC] Sentry:** monitoreo de excepciones de frontend y errores de experiencia.
-- **[PRÁCTICA] Pruebas de rutas protegidas:** verificar que la UI y backend respeten el mismo modelo de permisos.
-- **[PRÁCTICA] Observación de producción:** identificar regresiones reales que pruebas locales no reprodujeron.
+- **[TEC] Vitest:** pruebas básicas de lógica de presentación e integración TypeScript.
+- **[TEC] React Testing Library:** comprobar formularios, estados y comportamiento de componentes.
+- **[TEC] Playwright:** verificar flujos esenciales E2E entre UI, API y persistencia.
+- **[TEC] Lighthouse:** diagnóstico básico de accesibilidad y rendimiento, sin convertir puntajes en el objetivo.
+- **[TEC] Sentry:** localizar excepciones y regresiones de la interfaz.
+- **[PRÁCTICA] Pruebas de rutas protegidas:** verificar que UI y Backend respeten el mismo modelo de permisos, incluida la denegación de acceso por API directa.
+- **[PRÁCTICA] Deployment e integración:** configurar endpoints y entornos, proteger secretos y comprobar contratos y autenticación en la aplicación desplegada.
+- **[PRÁCTICA] Demostración de ingeniería:** conectar funcionalidades visibles con OpenAPI, decisiones de arquitectura, pruebas y métricas reales; documentar el alcance de los resultados mostrados.
+- **[PRÁCTICA] Observación de producción:** correlacionar fallos de la interfaz con trazas Backend y distinguir un error de presentación de un fallo del sistema.
 
 ---
 # PARTE III — BACKEND SOFTWARE ENGINEERING PROFUNDO
+
+> **Especialidad principal:** 25–28 se mantienen completos y con profundidad profesional en ambos ecosistemas. Los capítulos 29–40 tienen prioridad máxima: diseñar, implementar, probar, diagnosticar y operar servicios con garantías explícitas de datos, seguridad y recuperación.
 
 ## 25. Node.js avanzado: runtime, I/O y arquitectura de procesos
 
@@ -880,7 +1117,7 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Asynchronous I/O:** no bloquear solicitudes mientras se espera filesystem o red.
 - **[CONCEPTO] `process`, señales y variables:** ciclo de vida, configuración y apagado.
 - **[CONCEPTO] Buffers y encoding:** manejo correcto de datos binarios.
-- **[CONCEPTO] Streams y backpressure:** transferir archivos y respuestas grandes con memoria limitada.
+- **[CONCEPTO] Streams y backpressure:** transferir archivos y respuestas grandes con memoria limitada. 
 - **[CONCEPTO] EventEmitter:** eventos internos y gestión de listeners.
 - **[CONCEPTO] Worker Threads:** paralelizar trabajo CPU-bound cuando es necesario.
 - **[CONCEPTO] Child processes:** ejecutar subprocesos y controlar errores y permisos.
@@ -998,6 +1235,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 ## 29. Persistencia profesional desde TypeScript y Python
 
+> **Dominio prioritario:** aplicar SQL/PostgreSQL (14) desde ambos ecosistemas: transacciones, aislamiento, locks, índices y planes reales. Justificar límites transaccionales, preservar invariantes bajo concurrencia y ejecutar migraciones/backfills compatibles.
+
 - **[TEC] Prisma:** ORM y migraciones elegidos para TypeScript/PostgreSQL.
 - **[CONCEPTO] Prisma schema:** declaración de entidades, relaciones y constraints.
 - **[CONCEPTO] Prisma Client:** consultas tipadas y modelos generados.
@@ -1023,6 +1262,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Multi-tenancy:** aislamiento lógico/físico y autorización de datos por organización.
 
 ## 30. Redis, MongoDB y almacenamiento complementario
+
+> **Dominio prioritario:** justificar cada almacén por acceso, consistencia y durabilidad. Dominar invalidación, stampedes y límites de coordinación con Redis; PostgreSQL conserva la autoridad transaccional por defecto.
 
 ### 30.1. Redis
 
@@ -1063,6 +1304,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 ## 31. Diseño y gobierno de APIs — REST, contratos y protocolos
 
+> **Dominio prioritario:** diseñar contratos compatibles, errores y versionado; implementar idempotencia verificable, límites y recuperación ante reintentos. Las garantías deben sostenerse también bajo concurrencia y fallos parciales.
+
 - **[CONCEPTO] API-first/contract-first:** acordar comportamiento y tipos antes de implementación.
 - **[CONCEPTO] REST constraints:** recursos, uniformidad, statelessness y semántica HTTP.
 - **[CONCEPTO] Resource modeling:** rutas basadas en entidades, relaciones y operaciones.
@@ -1091,6 +1334,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Webhook testing/contract drift:** detectores de incompatibilidad en integraciones externas.
 
 ## 32. Identidad, autenticación y autorización — profundidad de seguridad
+
+> **Dominio prioritario:** comprender e integrar OAuth/OIDC y sesiones; aplicar autorización por recurso y aislamiento entre tenants. Verificar expiración, revocación y acceso denegado, además del flujo exitoso.
 
 - **[CONCEPTO] Identity proofing vs authentication:** verificar identidad inicial frente a autenticar sesiones.
 - **[CONCEPTO] Password authentication:** almacenamiento Argon2id, límites de intentos y reset seguro.
@@ -1121,6 +1366,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 ## 33. Mensajería, jobs, eventos y workflows
 
+> **Dominio prioritario:** implementar y diagnosticar duplicados, orden, reintentos, DLQ y recuperación de jobs. Conectar outbox/inbox con las transacciones y comprender persistencia/compensación de workflows; Kafka sigue condicionado a necesidades de event streaming.
+
 - **[CONCEPTO] Trabajo sincrónico/asíncrono:** decidir cuándo responder al cliente y continuar fuera del request.
 - **[CONCEPTO] Queue vs event bus vs event log:** modelos de procesamiento con semánticas distintas.
 - **[CONCEPTO] Producer/consumer:** desacoplar generación y ejecución de tareas.
@@ -1147,6 +1394,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Eventual consistency en workflows:** estados intermedios legítimos y reconciliación.
 
 ## 34. Arquitectura Backend: diseño de dominio y sistemas mantenibles
+
+> **Dominio prioritario:** definir límites de dominio, invariantes, ownership de datos y evolución compatible. Justificar monolito modular o servicios según el problema; microservicios no son un requisito para demostrar profundidad.
 
 - **[CONCEPTO] Modular monolith:** límites internos claros dentro de un despliegue único.
 - **[CONCEPTO] Layers y ports/adapters:** separar HTTP, lógica y persistencia.
@@ -1175,6 +1424,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Arquitectura evolutiva:** preservar capacidad de cambio mediante límites y pruebas.
 
 ## 35. Concurrencia y sistemas distribuidos — avanzado
+
+> **Dominio prioritario:** razonar sobre intercalaciones, carreras, aislamiento, consistencia y fallos parciales; verificar recuperación e idempotencia. El carácter avanzado expresa profundidad técnica, no baja prioridad ni obligación de construir infraestructura distribuida innecesaria.
 
 ### 35.1. Ejecución concurrente
 
@@ -1218,6 +1469,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 ## 36. Seguridad de APIs, servidores y cadena de suministro
 
+> **Dominio prioritario:** incorporar seguridad a contratos, autorización, validación, secretos y dependencias; verificar controles en límites de confianza y rutas de error, no solo describir amenazas.
+
 - **[CONCEPTO] OWASP Top 10 web:** categorías de riesgos frecuentes en aplicaciones.
 - **[CONCEPTO] OWASP API Security Top 10:** BOLA, broken authentication, consumo de recursos, configuración e integraciones inseguras.
 - **[CONCEPTO] OWASP ASVS:** requisitos verificables de seguridad de aplicaciones.
@@ -1250,6 +1503,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 ## 37. Testing profundo de backend y contratos
 
+> **Dominio prioritario:** comprobar invariantes con integración real, contratos, concurrencia y carga. Interpretar errores, throughput, percentiles de latencia y saturación; distinguir una suite verde de evidencia suficiente sobre comportamiento de producción.
+
 - **[TEC] Vitest:** tests de reglas y servicios TypeScript.
 - **[TEC] Supertest:** assertions sobre servidor Express y solicitudes HTTP.
 - **[TEC] pytest + httpx:** tests síncronos/asíncronos de FastAPI.
@@ -1261,7 +1516,6 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Test doubles para servicios externos:** simular fallos, timeouts y resultados inválidos.
 - **[CONCEPTO] Deterministic clocks/randomness:** hacer repetibles casos temporales y aleatorios.
 - **[CONCEPTO] Concurrency testing:** probar carreras, locks y reintentos.
-- **[CONCEPTO] Idempotency testing:** confirmar comportamiento ante duplicación de solicitudes/eventos.
 - **[CONCEPTO] Property-based tests:** propiedades de cálculos, parsers y reglas de dominio.
 - **[CONCEPTO] Security testing:** autorización, inyección, acceso transversal y límites.
 - **[TEC] k6:** pruebas de carga HTTP y escenarios de concurrencia.
@@ -1271,6 +1525,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] CI con servicios reales:** evitar suites que solo verifican mocks y no contratos de DB.
 
 ## 38. Observabilidad, confiabilidad y operación de servicios
+
+> **Dominio prioritario:** instrumentar recorridos completos, definir SLIs/SLOs, investigar incidentes y localizar cuellos de botella mediante logs, métricas y trazas. Saber mitigar, restaurar y documentar causas y prevención.
 
 - **[CONCEPTO] Three pillars: logs, metrics, traces:** observar eventos, agregados y causalidad.
 - **[TEC] OpenTelemetry:** estándar de instrumentación y propagación de telemetría.
@@ -1296,6 +1552,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Observabilidad segura:** redacción de PII y exclusión de secretos.
 
 ## 39. Contenedores, CI/CD, infraestructura como código y AWS
+
+> **Dominio prioritario:** desplegar y operar con Docker, AWS, CI/CD e infraestructura versionada; comprender permisos, red, migraciones, rollback y recuperación de backups. Kubernetes conserva su alcance avanzado y condicionado, sin convertirse en otro despliegue obligatorio.
 
 ### 39.1. Contenedores y entrega
 
@@ -1362,6 +1620,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 ## 40. Ingeniería de producción, rendimiento y evolución
 
+> **Dominio prioritario:** diagnosticar capacidad, latencia de cola, saturación y conexiones; sostener rendimiento y recuperación bajo carga. Fundamentar cambios con mediciones, costes y riesgos de operación.
+
 - **[CONCEPTO] Capacity planning:** estimar recursos con tráfico, concurrencia y crecimiento.
 - **[CONCEPTO] Little's Law:** relación entre throughput, latencia y solicitudes en vuelo.
 - **[CONCEPTO] Tail latency:** influencia de servicios lentos en respuestas agregadas.
@@ -1407,8 +1667,6 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 ## 42. ChatGPT, Codex y herramientas base de orquestación
 
-- **[TEC] ChatGPT:** razonamiento, especificación, análisis de alternativas y discusión técnica.
-- **[TEC] OpenAI Codex:** agente de programación elegido para investigar, modificar, ejecutar y revisar software.
 - **[CONCEPTO] Agent workspace:** archivos, terminal, permisos, conexiones y estado de trabajo disponibles.
 - **[CONCEPTO] Repository context:** estructura del repo, documentación, herramientas y restricciones.
 - **[CONCEPTO] Prompt como instrucción verificable:** describir objetivo, límites, comportamiento esperado y prohibiciones.
@@ -1552,11 +1810,13 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Professional accountability:** asumir seguridad, mantenimiento y consecuencias de cada entrega.
 
 ---
-# PARTE V — APPLIED AI ENGINEERING PROFUNDO
+#   
 
 > **Alcance:** diseñar, integrar, evaluar, asegurar y operar **productos que utilizan IA**. Se estudian fundamentos de ML y modelos abiertos lo suficiente para comprender su funcionamiento y sus límites, incluyendo inferencia y adaptación. No se sustituye esta especialización por «hacer llamadas a un LLM». No equivale a una carrera de investigación en entrenamiento de modelos fundacionales.
 
 ## 49. Fundamentos de inteligencia artificial y machine learning
+
+> **Prioridades de 49–52:** se conservan todos los contenidos. ML, matemáticas, evaluación, embeddings, tokenización e inferencia forman la base necesaria; la implementación profunda de entrenamiento, PyTorch avanzado y adaptación de pesos es complementaria y no bloquea la integración de IA en producción. Comprender el mecanismo no exige especializarse en entrenarlo.
 
 - **[CONCEPTO] IA simbólica vs estadística:** reglas explícitas frente a comportamientos aprendidos.
 - **[CONCEPTO] Machine learning:** ajustar modelos a datos y distinguir entrenamiento/inferencia.
@@ -1652,6 +1912,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[CONCEPTO] Agentic behavior vs model intelligence:** autonomía surge del sistema de herramientas, estado y permisos.
 
 ## 53. Consumo de modelos, gateways y contratos de integración
+
+> **Prioridad máxima de Applied AI:** 53–61 y 63–64 mantienen profundidad profesional en contratos, RAG, agentes, MCP, memoria, evaluaciones, seguridad, observabilidad, multimodalidad y operación. El dominio incluye recuperación, permisos, coste y calidad medible del sistema completo, además del uso de frameworks.
 
 - **[TEC] OpenRouter:** gateway elegido para acceso a modelos por contratos de API compatibles.
 - **[CONCEPTO] Model provider abstraction:** desacoplar selección de modelo de lógica de negocio.
@@ -1932,7 +2194,7 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 ## 62. Modelos abiertos, fine-tuning e inferencia avanzada
 
-> Área avanzada para comprender y operar modelos de terceros con mayor profundidad. No implica sustituir el objetivo del roadmap por investigación de modelos fundacionales.
+> **Especialización complementaria:** se conservan todos los contenidos de modelos abiertos, fine-tuning y serving avanzado. Profundizar en entrenamiento/adaptación y operación propia cuando calidad, privacidad, coste o latencia lo justifiquen; no son prerrequisitos para dominar APIs, RAG y agentes en producción. No implica sustituir el objetivo del roadmap por investigación de modelos fundacionales.
 
 - **[TEC] Hugging Face Transformers:** APIs y artefactos estándar para modelos abiertos.
 - **[TEC] PyTorch:** ejecución de tensores, módulos y gradientes fundamentales.
@@ -2011,6 +2273,8 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 > **Alcance:** seguir siendo ingeniero de software, pero con responsabilidad por la definición técnica, el alcance y el funcionamiento útil del producto. **No** es un itinerario de Product Manager, growth, marketing, UX researcher o diseñador. Se conservan Product Thinking, especificación, priorización técnica, arquitectura, instrumentación y decisiones de producto.
 
 ## 65. Product Thinking para ingenieros
+
+> **Énfasis de 65–70:** conservar íntegro el contenido y reforzar requisitos (66), System Design (67), Technical Ownership (68) y arquitectura de producto (70). Aplicar este criterio a contratos, invariantes, fiabilidad, coste y resultados útiles del Backend; no exige especialización visual.
 
 - **[CONCEPTO] Product Engineer:** desarrollar software con criterio sobre el problema y sus consecuencias, no solo implementar tickets.
 - **[CONCEPTO] Problem framing:** precisar cuál es el problema técnico/productivo que se intenta resolver.
@@ -2108,9 +2372,7 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 - **[PATRÓN] Saga:** consistencia de flujos con compensaciones.
 - **[PATRÓN] Circuit breaker/bulkhead:** contener fallos de dependencias.
 - **[PATRÓN] Retry with exponential backoff:** recuperarse sin agravar sobrecarga.
-- **[PATRÓN] Strangler migration:** reemplazar sistemas gradualmente.
 - **[PATRÓN] Backend for Frontend:** contratos por necesidad de cliente.
-- **[PATRÓN] Rate limiting:** proteger recursos compartidos y evitar abusos.
 - **[PATRÓN] Feature flags/kill switches:** separar despliegue de activación y poder revertir efectos.
 - **[PATRÓN] Durable workflows:** controlar secuencias de trabajo prolongadas que sobreviven fallos.
 - **[PATRÓN] Multi-tenant architecture:** aislar organizaciones mediante permisos y modelo de datos.
@@ -2173,7 +2435,6 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 - **[CONCEPTO] Requirements-to-system mapping:** traducir una necesidad a límites, contratos y persistencia.
 - **[CONCEPTO] Thin vertical slices:** trabajar a través de capas con responsabilidad clara sin crear componentes aislados inútiles.
-- **[CONCEPTO] MVP técnico vs prototipo:** distinguir comportamiento robusto mínimo de demostración descartable.
 - **[CONCEPTO] Product surface area:** reducir caminos y estados adicionales que crean costo de mantenimiento.
 - **[CONCEPTO] Data authority:** definir qué componente gobierna cada información/estado.
 - **[CONCEPTO] API ownership y compatibilidad:** permitir que frontend/backend/IA evolucionen sin ruptura.
@@ -2196,22 +2457,24 @@ No forman parte del stack que se estudiará: **Java/Spring, C#/.NET, Go, Vue, An
 
 # MAPA DE DEPENDENCIAS — RESUMEN VISUAL
 
-> Visualización **orientativa**, no otro capítulo ni una etapa final obligatoria. El orden exhaustivo es el de las secciones numeradas anteriores.
+> Visualización **orientativa**, no otro capítulo ni una etapa final obligatoria. La numeración conserva el mapa de contenidos; las flechas indican dependencias entre ramas. Backend puede iniciarse tras 01–17 sin completar React/Next.js. La integración 23–24 reúne ambas capas. AI-native se aplica transversalmente y Product Engineering acompaña las decisiones de diseño.
 
 ```mermaid
 flowchart TD
-    A[01–04 · Lógica, matemáticas, computadoras, shell] --> B[05–10 · Programación, algoritmos, calidad, testing]
-    B --> C[11–14 · Redes, seguridad, datos, SQL/PostgreSQL]
-    C --> D[15–17 · JavaScript, TypeScript, toolchain]
-    D --> E[18–24 · HTML/CSS, navegador, React, Next.js, Full-Stack]
-    E --> F[25–28 · Node.js, Express.js, Python, FastAPI]
-    F --> G[29–40 · Datos, APIs, identidad, arquitectura, sistemas, AWS]
-    G --> H[41–48 · AI-Native SWE · Codex y ChatGPT]
-    H --> I[49–64 · Applied AI · LLM, RAG, agentes, evals, seguridad]
-    I --> J[65–70 · Product Engineering y System Design]
-    C -.-> I
+    A["01–14 · Fundamentos SWE, redes, seguridad y datos"] --> B["15–17 · JavaScript, TypeScript y toolchain"]
+    B --> C["25–28 · Node/Express y Python/FastAPI"]
+    B --> D["18–22 · Frontend funcional"]
+    C --> E["29–40 · Backend, sistemas y producción"]
+    D --> F["23–24 · Integración y demostración"]
+    E --> F
+    B -.-> G["41–48 · AI-native transversal"]
+    A --> H["49–52 · Fundamentos de Applied AI"]
+    E --> I["53–61 y 63–64 · Applied AI en producción"]
+    H --> I
     G -.-> I
-    G -.-> J
+    H -.-> J["62 · Modelos y serving avanzado complementarios"]
+    E --> K["65–70 · Producto, System Design y ownership"]
+    I -.-> K
 ```
 
 ## Inventario compacto de tecnologías elegidas por función
@@ -2220,8 +2483,8 @@ flowchart TD
 |---|---|---|
 | Lenguaje web/servidor | TypeScript | JavaScript se domina como lenguaje subyacente |
 | Lenguaje backend/IA | Python | No solo scripts: servidor, concurrencia y sistemas de IA |
-| Interfaz | React | Librería de UI |
-| Framework web React | Next.js App Router | Añade routing/renderizado/servidor; no sustituye React |
+| Interfaz | React | Dominio funcional de UI e integración con APIs |
+| Framework web React | Next.js App Router | Routing, auth, rendering y despliegue a nivel funcional; no sustituye React |
 | Estilos | CSS + Tailwind CSS | CSS sigue siendo la base obligatoria |
 | Componentes | shadcn/ui | Composición de código bajo control del equipo |
 | Estado local compartido | Zustand | No reemplaza caché de estado remoto |
@@ -2241,9 +2504,9 @@ flowchart TD
 | Vector search | PostgreSQL + pgvector | Reutiliza controles y modelo SQL |
 | Agent workflows | LangGraph | Estado, routing, tools, checkpoints |
 | APIs de modelos | OpenRouter | Conocimiento profundo del contrato subyacente |
-| Modelos abiertos | PyTorch + Transformers | Comprensión/ejecución/adaptación, no investigación fundacional |
+| Modelos abiertos | PyTorch + Transformers | Fundamentos e inferencia; entrenamiento/adaptación profundos complementarios |
 | Ajuste eficiente | PEFT/LoRA | Capacidad avanzada cuando RAG/prompt no bastan |
-| Serving abierto | vLLM | Inferencia optimizada en hardware adecuado |
+| Serving abierto | vLLM | Serving avanzado complementario cuando se justifica operar modelos propios |
 | Evaluación RAG | Ragas | Medir retrieval y fidelidad a contexto |
 | Evaluación adversarial | promptfoo | Pruebas y regresiones de aplicaciones LLM |
 | Trazabilidad LLM | Langfuse | Observabilidad de prompts, steps y costo |
@@ -2347,12 +2610,11 @@ Estas capacidades representan la dirección del producto, no su backlog definiti
 
 | Capa | Tecnologías principales |
 |---|---|
-| Lenguajes | TypeScript, JavaScript, SQL |
+| Lenguajes | TypeScript, JavaScript, PostgreSQL |
 | Frontend | React, Next.js, HTML5, CSS3, Tailwind CSS |
 | Backend | Node.js, Express.js |
 | Contratos y comunicación | REST, OpenAPI, WebSockets/SSE donde corresponda |
 | Persistencia | PostgreSQL, Prisma |
-| Estado y procesamiento asíncrono | Redis, BullMQ |
 | Infraestructura | Docker, AWS, GitHub Actions, Terraform según necesidad |
 | Calidad y operación | Vitest, Playwright, Supertest, OpenTelemetry, Sentry |
 | Desarrollo AI-native | ChatGPT, Codex |
@@ -2531,6 +2793,14 @@ Será especialmente representativo de las competencias de Applied AI Engineer, A
 Adicionalmente, el concepto posee potencial para explorar una propuesta comercial orientada al mercado de inversión minorista, particularmente en Latinoamérica, sin que ello constituya un compromiso de emprendimiento.
 
 ---
+2. RepoAtlas — Explorador inteligente de arquitectura de código
+Algoritmos · Developer Tools · Análisis estático
+Una aplicación que analiza repositorios de software y genera un mapa interactivo de su arquitectura: módulos, dependencias, funciones, clases y relaciones entre componentes.
+
+4. ModelBench — Laboratorio de evaluación de sistemas de IA
+Applied AI · Python · MLOps
+Una plataforma para desarrollar, comparar y evaluar sistemas basados en modelos de IA mediante conjuntos de pruebas reproducibles. Permite determinar cuál configuración funciona mejor, cuánto cuesta y qué errores comete.
+---
 
 # CRITERIOS COMPARTIDOS Y ALCANCE DE ESTA DEFINICIÓN
 
@@ -2559,3 +2829,589 @@ Cuando llegue la etapa de implementación, cada producto se desarrollará median
 En esta versión permanecen deliberadamente abiertos los diseños de interfaz, flujos específicos, modelos de datos, contratos de API, límites de servicios, agentes concretos y detalles de infraestructura.
 
 **Estado final de este documento:** visión de producto, diferenciación, plataforma, competencias y dirección tecnológica establecidos. Especificaciones E2E pendientes de elaboración futura.
+---
+# Arquitecturas Backend — Top 4
+
+## 1. Microservices Architecture — Arquitectura de microservicios
+
+**Definición:** descompone un sistema en servicios desplegables de manera independiente, organizados por capacidades de negocio y comunicados mediante contratos de red o mensajería.
+
+### Árbol completo de referencia — Monorepo de microservicios
+
+```text
+backend-platform/
+├── services/
+│   ├── identity-service/
+│   │   ├── src/
+│   │   │   ├── api/
+│   │   │   │   ├── auth-routes
+│   │   │   │   └── user-routes
+│   │   │   ├── application/
+│   │   │   │   ├── register-user
+│   │   │   │   └── authenticate-user
+│   │   │   ├── domain/
+│   │   │   │   ├── user
+│   │   │   │   └── session
+│   │   │   ├── persistence/
+│   │   │   │   └── user-repository
+│   │   │   └── bootstrap/
+│   │   │       └── server
+│   │   ├── database/
+│   │   │   └── migrations/
+│   │   ├── tests/
+│   │   ├── deploy/
+│   │   └── service-manifest
+│   │
+│   ├── catalog-service/
+│   │   ├── src/
+│   │   │   ├── api/
+│   │   │   │   ├── product-routes
+│   │   │   │   └── category-routes
+│   │   │   ├── application/
+│   │   │   │   ├── publish-product
+│   │   │   │   └── change-price
+│   │   │   ├── domain/
+│   │   │   │   ├── product
+│   │   │   │   ├── category
+│   │   │   │   └── price
+│   │   │   ├── persistence/
+│   │   │   │   └── product-repository
+│   │   │   └── bootstrap/
+│   │   │       └── server
+│   │   ├── database/
+│   │   │   └── migrations/
+│   │   ├── tests/
+│   │   ├── deploy/
+│   │   └── service-manifest
+│   │
+│   ├── inventory-service/
+│   │   ├── src/
+│   │   │   ├── api/
+│   │   │   │   └── inventory-routes
+│   │   │   ├── application/
+│   │   │   │   ├── reserve-stock
+│   │   │   │   └── release-stock
+│   │   │   ├── domain/
+│   │   │   │   ├── stock-item
+│   │   │   │   └── reservation
+│   │   │   ├── persistence/
+│   │   │   │   └── stock-repository
+│   │   │   └── bootstrap/
+│   │   │       └── server
+│   │   ├── database/
+│   │   │   └── migrations/
+│   │   ├── tests/
+│   │   ├── deploy/
+│   │   └── service-manifest
+│   │
+│   ├── orders-service/
+│   │   ├── src/
+│   │   │   ├── api/
+│   │   │   │   └── order-routes
+│   │   │   ├── application/
+│   │   │   │   ├── place-order
+│   │   │   │   └── cancel-order
+│   │   │   ├── domain/
+│   │   │   │   ├── order
+│   │   │   │   ├── order-line
+│   │   │   │   └── order-status
+│   │   │   ├── clients/
+│   │   │   │   ├── catalog-client
+│   │   │   │   └── inventory-client
+│   │   │   ├── messaging/
+│   │   │   │   ├── event-publisher
+│   │   │   │   └── event-consumers
+│   │   │   ├── persistence/
+│   │   │   │   ├── order-repository
+│   │   │   │   └── outbox
+│   │   │   └── bootstrap/
+│   │   │       └── server
+│   │   ├── database/
+│   │   │   └── migrations/
+│   │   ├── tests/
+│   │   ├── deploy/
+│   │   └── service-manifest
+│   │
+│   └── payments-service/
+│       ├── src/
+│       │   ├── api/
+│       │   │   ├── payment-routes
+│       │   │   └── webhook-routes
+│       │   ├── application/
+│       │   │   ├── capture-payment
+│       │   │   └── refund-payment
+│       │   ├── domain/
+│       │   │   ├── payment
+│       │   │   └── refund
+│       │   ├── integrations/
+│       │   │   └── payment-provider
+│       │   ├── persistence/
+│       │   │   └── payment-repository
+│       │   └── bootstrap/
+│       │       └── server
+│       ├── database/
+│       │   └── migrations/
+│       ├── tests/
+│       ├── deploy/
+│       └── service-manifest
+│
+├── gateways/
+│   └── public-api/
+│       ├── routes/
+│       ├── authentication/
+│       ├── rate-limiting/
+│       ├── routing/
+│       └── deploy/
+│
+├── contracts/
+│   ├── http/
+│   │   ├── identity-api
+│   │   ├── catalog-api
+│   │   ├── orders-api
+│   │   └── payments-api
+│   └── events/
+│       ├── order-placed-v1
+│       ├── stock-reserved-v1
+│       └── payment-captured-v1
+│
+├── infrastructure/
+│   ├── networking/
+│   ├── service-discovery/
+│   ├── databases/
+│   ├── messaging/
+│   ├── secrets/
+│   └── observability/
+│       ├── logging/
+│       ├── metrics/
+│       ├── tracing/
+│       └── alerting/
+│
+├── deployment/
+│   ├── environments/
+│   │   ├── development/
+│   │   ├── staging/
+│   │   └── production/
+│   └── pipelines/
+│       ├── identity-service/
+│       ├── catalog-service/
+│       ├── inventory-service/
+│       ├── orders-service/
+│       └── payments-service/
+│
+├── tests/
+│   ├── contract/
+│   ├── integration/
+│   ├── e2e/
+│   └── resilience/
+├── docs/
+│   ├── system-architecture/
+│   ├── service-catalog/
+│   ├── runbooks/
+│   └── architecture-decisions/
+├── scripts/
+└── workspace-manifest
+```
+
+### Descripción de carpetas
+
+| Carpeta | Responsabilidad |
+|---|---|
+| `services/` | Contiene las aplicaciones independientes del sistema. |
+| `identity-service/` | Servicio responsable de identidades y autenticación. |
+| `catalog-service/` | Servicio de información comercial de productos. |
+| `inventory-service/` | Servicio responsable de las existencias y reservas. |
+| `orders-service/` | Servicio responsable de pedidos. |
+| `payments-service/` | Servicio responsable de cobros y devoluciones. |
+| `clients/` | Adaptadores para llamar a las APIs de otros servicios. |
+| `messaging/` | Publicación y consumo de mensajes. |
+| `gateways/` | Componentes de entrada y enrutamiento. |
+| `contracts/http/` | Contratos de APIs entre servicios. |
+| `contracts/events/` | Esquemas de mensajes y eventos intercambiados. |
+| `infrastructure/` | Infraestructura operativa del sistema distribuido. |
+| `service-discovery/` | Resolución de ubicaciones de servicios. |
+| `observability/` | Logging, métricas, trazas distribuidas y alertas. |
+| `deployment/pipelines/` | Automatización de despliegues independientes. |
+| `tests/contract/` | Compatibilidad entre productores y consumidores. |
+| `tests/resilience/` | Comportamiento frente a fallos parciales. |
+
+**Cómo reconocerla:** cada servicio posee su propio arranque, ciclo de despliegue y límites de ejecución. Una estructura de monorepo no contradice la independencia de despliegue; también es posible mantener cada servicio en un repositorio separado.
+
+---
+
+## 2. Feature-Based Architecture — Organización por funcionalidades
+
+**Definición:** agrupa el código por capacidades del negocio y no por categorías técnicas globales.
+
+### Árbol completo de referencia
+
+```text
+backend/
+├── config/
+│   ├── application
+│   ├── database
+│   └── security
+│
+├── src/
+│   ├── features/
+│   │   ├── auth/
+│   │   │   ├── auth-controller
+│   │   │   ├── auth-service
+│   │   │   ├── auth-repository
+│   │   │   ├── login-request
+│   │   │   ├── session
+│   │   │   └── auth-routes
+│   │   │
+│   │   ├── catalog/
+│   │   │   ├── catalog-controller
+│   │   │   ├── catalog-service
+│   │   │   ├── product-repository
+│   │   │   ├── product
+│   │   │   ├── product-search
+│   │   │   └── catalog-routes
+│   │   │
+│   │   ├── inventory/
+│   │   │   ├── inventory-controller
+│   │   │   ├── inventory-service
+│   │   │   ├── inventory-repository
+│   │   │   ├── stock
+│   │   │   ├── stock-reservation
+│   │   │   └── inventory-routes
+│   │   │
+│   │   ├── orders/
+│   │   │   ├── order-controller
+│   │   │   ├── order-service
+│   │   │   ├── order-repository
+│   │   │   ├── order
+│   │   │   ├── order-line
+│   │   │   ├── order-validator
+│   │   │   └── order-routes
+│   │   │
+│   │   └── payments/
+│   │       ├── payment-controller
+│   │       ├── payment-service
+│   │       ├── payment-repository
+│   │       ├── payment
+│   │       ├── payment-provider
+│   │       └── payment-routes
+│   │
+│   ├── shared/
+│   │   ├── errors/
+│   │   ├── pagination/
+│   │   ├── logging/
+│   │   └── time/
+│   │
+│   ├── infrastructure/
+│   │   ├── database/
+│   │   ├── cache/
+│   │   └── messaging/
+│   │
+│   └── bootstrap/
+│       ├── application
+│       └── server
+│
+├── database/
+│   ├── migrations/
+│   └── seeds/
+├── tests/
+│   ├── features/
+│   │   ├── auth/
+│   │   ├── catalog/
+│   │   ├── inventory/
+│   │   ├── orders/
+│   │   └── payments/
+│   └── e2e/
+├── docs/
+│   ├── api/
+│   └── architecture/
+├── deploy/
+│   ├── containers/
+│   └── environments/
+├── scripts/
+└── project-manifest
+```
+
+### Descripción de carpetas
+
+| Carpeta | Responsabilidad |
+|---|---|
+| `features/` | Contenedor de funcionalidades de negocio. |
+| `auth/` | Todo lo relacionado con autenticación y sesiones. |
+| `catalog/` | Productos, búsqueda y publicación comercial. |
+| `inventory/` | Existencias y reservas. |
+| `orders/` | Pedidos, líneas y validaciones. |
+| `payments/` | Operaciones de pago e integración del proveedor. |
+| `shared/` | Capacidades transversales reutilizables. |
+| `infrastructure/` | Mecanismos técnicos compartidos, como conexiones, cache y mensajería. |
+| `bootstrap/` | Ensamblaje e inicialización de la aplicación. |
+
+**Cómo reconocerla:** las funcionalidades son las carpetas principales, y dentro de cada una conviven controladores, modelos, servicios y persistencia.
+
+---
+
+## 3. Layered Architecture — Arquitectura por capas
+
+**Definición:** divide el backend horizontalmente según responsabilidades técnicas, como presentación, negocio y persistencia.
+
+### Árbol completo de referencia
+
+```text
+backend/
+├── config/
+│   ├── application
+│   ├── database
+│   ├── security
+│   └── logging
+│
+├── src/
+│   ├── presentation/
+│   │   ├── controllers/
+│   │   │   ├── auth-controller
+│   │   │   ├── product-controller
+│   │   │   ├── inventory-controller
+│   │   │   ├── order-controller
+│   │   │   └── payment-controller
+│   │   ├── routes/
+│   │   │   ├── auth-routes
+│   │   │   ├── product-routes
+│   │   │   ├── order-routes
+│   │   │   └── payment-routes
+│   │   ├── middleware/
+│   │   │   ├── authentication
+│   │   │   ├── authorization
+│   │   │   ├── error-handler
+│   │   │   └── rate-limiter
+│   │   ├── requests/
+│   │   │   ├── create-order-request
+│   │   │   └── create-product-request
+│   │   └── responses/
+│   │       ├── order-response
+│   │       └── product-response
+│   │
+│   ├── business/
+│   │   ├── services/
+│   │   │   ├── authentication-service
+│   │   │   ├── product-service
+│   │   │   ├── inventory-service
+│   │   │   ├── order-service
+│   │   │   └── payment-service
+│   │   ├── models/
+│   │   │   ├── user
+│   │   │   ├── product
+│   │   │   ├── stock
+│   │   │   ├── order
+│   │   │   └── payment
+│   │   ├── validators/
+│   │   │   ├── order-validator
+│   │   │   └── payment-validator
+│   │   └── policies/
+│   │       ├── pricing-policy
+│   │       └── cancellation-policy
+│   │
+│   ├── data/
+│   │   ├── repositories/
+│   │   │   ├── user-repository
+│   │   │   ├── product-repository
+│   │   │   ├── inventory-repository
+│   │   │   ├── order-repository
+│   │   │   └── payment-repository
+│   │   ├── queries/
+│   │   │   ├── sales-report
+│   │   │   └── product-search
+│   │   └── connection/
+│   │       ├── connection-pool
+│   │       └── transaction-manager
+│   │
+│   ├── integrations/
+│   │   ├── payment-provider
+│   │   ├── email-provider
+│   │   └── storage-provider
+│   │
+│   └── bootstrap/
+│       ├── application
+│       └── server
+│
+├── database/
+│   ├── migrations/
+│   ├── seeds/
+│   └── schema/
+│
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   └── e2e/
+│
+├── docs/
+│   ├── architecture/
+│   └── api/
+├── deploy/
+│   ├── containers/
+│   └── environments/
+├── scripts/
+│   ├── migrate
+│   └── seed
+└── project-manifest
+```
+
+### Descripción de carpetas
+
+| Carpeta | Responsabilidad |
+|---|---|
+| `presentation/` | Expone operaciones y adapta solicitudes/respuestas del exterior. |
+| `controllers/` | Recibe las solicitudes y delega a la capa de negocio. |
+| `routes/` | Relaciona rutas y métodos HTTP con controladores. |
+| `middleware/` | Procesa responsabilidades transversales del transporte. |
+| `business/` | Contiene reglas y operaciones del negocio. |
+| `services/` | Ejecuta y coordina operaciones comerciales. |
+| `models/` | Representa conceptos y estado del negocio. |
+| `validators/` | Comprueba reglas y condiciones antes de ejecutar operaciones. |
+| `policies/` | Encapsula decisiones comerciales reutilizables. |
+| `data/` | Implementa acceso y persistencia de información. |
+| `repositories/` | Recupera y guarda datos mediante interfaces de persistencia. |
+| `queries/` | Contiene consultas especializadas, como reportes o búsquedas. |
+| `connection/` | Gestiona conexiones y transacciones. |
+| `integrations/` | Comunicación con sistemas externos. |
+| `bootstrap/` | Inicialización y ensamblaje de la aplicación. |
+
+**Cómo reconocerla:** las carpetas principales de `src/` representan tecnologías o responsabilidades; los archivos de distintos dominios conviven dentro de ellas. Recorrido habitual: `Controller → Service → Repository → Database`.
+
+---
+
+## 4. Clean Architecture — Arquitectura limpia
+
+**Definición:** coloca las reglas de negocio en el centro y dirige las dependencias del código hacia las capas internas. Los mecanismos externos —HTTP, frameworks, bases de datos— pertenecen a las capas exteriores.
+
+### Árbol completo de referencia
+
+```text
+backend/
+├── config/
+│   ├── application
+│   ├── database
+│   └── security
+│
+├── src/
+│   ├── domain/
+│   │   ├── entities/
+│   │   │   ├── user
+│   │   │   ├── product
+│   │   │   ├── order
+│   │   │   ├── order-line
+│   │   │   └── payment
+│   │   ├── value-objects/
+│   │   │   ├── money
+│   │   │   ├── email-address
+│   │   │   └── product-sku
+│   │   ├── services/
+│   │   │   └── pricing-policy
+│   │   ├── events/
+│   │   │   ├── order-placed
+│   │   │   └── payment-captured
+│   │   ├── rules/
+│   │   │   ├── order-invariants
+│   │   │   └── stock-invariants
+│   │   └── errors/
+│   │       └── domain-error
+│   │
+│   ├── application/
+│   │   ├── use-cases/
+│   │   │   ├── auth/
+│   │   │   │   ├── register-user
+│   │   │   │   └── login
+│   │   │   ├── catalog/
+│   │   │   │   ├── create-product
+│   │   │   │   └── search-products
+│   │   │   ├── inventory/
+│   │   │   │   ├── reserve-stock
+│   │   │   │   └── release-stock
+│   │   │   ├── orders/
+│   │   │   │   ├── place-order
+│   │   │   │   └── cancel-order
+│   │   │   └── payments/
+│   │   │       ├── capture-payment
+│   │   │       └── refund-payment
+│   │   ├── ports/
+│   │   │   ├── user-repository
+│   │   │   ├── order-repository
+│   │   │   ├── inventory-repository
+│   │   │   ├── payment-gateway
+│   │   │   └── event-publisher
+│   │   ├── dto/
+│   │   │   ├── place-order-input
+│   │   │   └── order-output
+│   │   └── policies/
+│   │       └── authorization-policy
+│   │
+│   ├── interface-adapters/
+│   │   ├── controllers/
+│   │   │   ├── auth-controller
+│   │   │   ├── catalog-controller
+│   │   │   ├── order-controller
+│   │   │   └── payment-controller
+│   │   ├── presenters/
+│   │   │   ├── order-presenter
+│   │   │   └── product-presenter
+│   │   ├── gateways/
+│   │   │   ├── order-data-gateway
+│   │   │   └── payment-data-gateway
+│   │   └── mappers/
+│   │       ├── order-mapper
+│   │       └── payment-mapper
+│   │
+│   ├── infrastructure/
+│   │   ├── web/
+│   │   │   ├── routes/
+│   │   │   └── middleware/
+│   │   ├── persistence/
+│   │   │   ├── database-connection
+│   │   │   ├── order-repository-impl
+│   │   │   └── inventory-repository-impl
+│   │   ├── external/
+│   │   │   ├── payment-provider-adapter
+│   │   │   └── email-provider-adapter
+│   │   ├── messaging/
+│   │   │   └── event-publisher-impl
+│   │   └── observability/
+│   │       └── logger
+│   │
+│   └── bootstrap/
+│       ├── dependency-composition
+│       └── application
+│
+├── database/
+│   ├── migrations/
+│   └── seeds/
+├── tests/
+│   ├── domain/
+│   ├── application/
+│   ├── adapters/
+│   ├── integration/
+│   └── e2e/
+├── docs/
+│   ├── architecture/
+│   └── api/
+├── deploy/
+├── scripts/
+└── project-manifest
+```
+
+### Descripción de carpetas
+
+| Carpeta | Responsabilidad |
+|---|---|
+| `domain/` | Reglas y conceptos fundamentales del negocio, independientes de frameworks. |
+| `entities/` | Objetos con identidad y comportamiento de negocio. |
+| `value-objects/` | Conceptos definidos por su valor, como dinero o direcciones. |
+| `events/` | Hechos ocurridos dentro del dominio. |
+| `application/` | Casos de uso que ejecutan operaciones del sistema. |
+| `use-cases/` | Operaciones específicas, como confirmar pedido. |
+| `ports/` | Contratos que los casos de uso necesitan. |
+| `dto/` | Datos que entran o salen de los casos de uso. |
+| `interface-adapters/` | Traduce entre formatos externos y modelos internos. |
+| `controllers/` | Adaptación de solicitudes a operaciones de aplicación. |
+| `presenters/` | Adaptación de resultados a representaciones consumibles. |
+| `gateways/` | Componentes que conectan modelos externos con contratos internos. |
+| `mappers/` | Conversión de representaciones. |
+| `infrastructure/` | Frameworks, persistencia, servicios externos y mecanismos técnicos. |
+| `bootstrap/` | Conecta implementaciones externas con los contratos de aplicación. |
+
+**Cómo reconocerla:** `domain`, `application`, `interface-adapters` e `infrastructure` reflejan sus capas habituales. La implementación exterior depende de los contratos interiores, no al revés.
